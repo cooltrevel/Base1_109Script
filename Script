@@ -1,0 +1,730 @@
+local G2L = {};
+
+-- StarterGui.ScreenGui
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- StarterGui.ScreenGui.ScriptBase
+G2L["2"] = Instance.new("Frame", G2L["1"]);
+G2L["2"]["BorderSizePixel"] = 0;
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2"]["Size"] = UDim2.new(0, 350, 0, 250);
+G2L["2"]["Position"] = UDim2.new(0.357, 0, 0.23172, 0);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2"]["Name"] = [[ScriptBase]];
+G2L["2"]["BackgroundTransparency"] = 0.2;
+
+
+-- StarterGui.ScreenGui.ScriptBase.CloseButton
+G2L["3"] = Instance.new("TextButton", G2L["2"]);
+G2L["3"]["TextWrapped"] = true;
+G2L["3"]["BorderSizePixel"] = 0;
+G2L["3"]["TextSize"] = 14;
+G2L["3"]["TextScaled"] = true;
+G2L["3"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+G2L["3"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["3"]["BackgroundTransparency"] = 0.8;
+G2L["3"]["Size"] = UDim2.new(0, 40, 0, 40);
+G2L["3"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3"]["Text"] = [[X]];
+G2L["3"]["Name"] = [[CloseButton]];
+G2L["3"]["Position"] = UDim2.new(0.88506, 0, 0, 0);
+
+
+-- StarterGui.ScreenGui.ScriptBase.CloseButton.UICorner
+G2L["4"] = Instance.new("UICorner", G2L["3"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.UIDragDetector
+G2L["5"] = Instance.new("UIDragDetector", G2L["2"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.FlyButton
+G2L["6"] = Instance.new("TextButton", G2L["2"]);
+G2L["6"]["TextWrapped"] = true;
+G2L["6"]["BorderSizePixel"] = 0;
+G2L["6"]["TextSize"] = 14;
+G2L["6"]["TextScaled"] = true;
+G2L["6"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6"]["BackgroundTransparency"] = 0.2;
+G2L["6"]["Size"] = UDim2.new(0, 70, 0, 40);
+G2L["6"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6"]["Text"] = [[Fly]];
+G2L["6"]["Name"] = [[FlyButton]];
+
+
+-- StarterGui.ScreenGui.ScriptBase.FlyButton.UICorner
+G2L["7"] = Instance.new("UICorner", G2L["6"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.NoclipButton
+G2L["8"] = Instance.new("TextButton", G2L["2"]);
+G2L["8"]["TextWrapped"] = true;
+G2L["8"]["BorderSizePixel"] = 0;
+G2L["8"]["TextSize"] = 14;
+G2L["8"]["TextScaled"] = true;
+G2L["8"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["8"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["8"]["BackgroundTransparency"] = 0.2;
+G2L["8"]["Size"] = UDim2.new(0, 70, 0, 40);
+G2L["8"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["Text"] = [[Noclip]];
+G2L["8"]["Name"] = [[NoclipButton]];
+G2L["8"]["Position"] = UDim2.new(0, 0, 0.84, 0);
+
+
+-- StarterGui.ScreenGui.ScriptBase.NoclipButton.UICorner
+G2L["9"] = Instance.new("UICorner", G2L["8"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.ONOFFNoclip
+G2L["a"] = Instance.new("TextLabel", G2L["2"]);
+G2L["a"]["TextWrapped"] = true;
+G2L["a"]["BorderSizePixel"] = 0;
+G2L["a"]["TextSize"] = 14;
+G2L["a"]["TextScaled"] = true;
+G2L["a"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+G2L["a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["BackgroundTransparency"] = 0.2;
+G2L["a"]["Size"] = UDim2.new(0, 70, 0, 40);
+G2L["a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["Text"] = [[OFF]];
+G2L["a"]["Name"] = [[ONOFFNoclip]];
+G2L["a"]["Position"] = UDim2.new(0.21429, 0, 0.84, 0);
+
+
+-- StarterGui.ScreenGui.ScriptBase.ONOFFNoclip.UICorner
+G2L["b"] = Instance.new("UICorner", G2L["a"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.SpeedButton
+G2L["c"] = Instance.new("TextButton", G2L["2"]);
+G2L["c"]["TextWrapped"] = true;
+G2L["c"]["BorderSizePixel"] = 0;
+G2L["c"]["TextSize"] = 14;
+G2L["c"]["TextScaled"] = true;
+G2L["c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["c"]["BackgroundTransparency"] = 0.2;
+G2L["c"]["Size"] = UDim2.new(0, 70, 0, 40);
+G2L["c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["c"]["Text"] = [[Speed]];
+G2L["c"]["Name"] = [[SpeedButton]];
+G2L["c"]["Position"] = UDim2.new(0, 0, 0.16, 0);
+
+
+-- StarterGui.ScreenGui.ScriptBase.SpeedButton.UICorner
+G2L["d"] = Instance.new("UICorner", G2L["c"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.SetSpeed
+G2L["e"] = Instance.new("TextBox", G2L["2"]);
+G2L["e"]["Name"] = [[SetSpeed]];
+G2L["e"]["BorderSizePixel"] = 0;
+G2L["e"]["TextWrapped"] = true;
+G2L["e"]["TextSize"] = 14;
+G2L["e"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["TextScaled"] = true;
+G2L["e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["e"]["Size"] = UDim2.new(0, 70, 0, 40);
+G2L["e"]["Position"] = UDim2.new(0.21429, 0, 0.16, 0);
+G2L["e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["Text"] = [[set speed]];
+G2L["e"]["BackgroundTransparency"] = 0.2;
+
+
+-- StarterGui.ScreenGui.ScriptBase.SetSpeed.UICorner
+G2L["f"] = Instance.new("UICorner", G2L["e"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.YesIreal109Person
+G2L["10"] = Instance.new("TextLabel", G2L["2"]);
+G2L["10"]["TextWrapped"] = true;
+G2L["10"]["BorderSizePixel"] = 0;
+G2L["10"]["TextSize"] = 14;
+G2L["10"]["TextScaled"] = true;
+G2L["10"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["10"]["FontFace"] = Font.new([[rbxasset://fonts/families/Merriweather.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["10"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["10"]["BackgroundTransparency"] = 0.3;
+G2L["10"]["RichText"] = true;
+G2L["10"]["Size"] = UDim2.new(0, 349, 0, 13);
+G2L["10"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["10"]["Text"] = [[YesIreal109Person-Script]];
+G2L["10"]["Name"] = [[YesIreal109Person]];
+G2L["10"]["Position"] = UDim2.new(0, 0, -0.052, 0);
+
+
+-- StarterGui.ScreenGui.ScriptBase.YesIreal109Person.UICorner
+G2L["11"] = Instance.new("UICorner", G2L["10"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.RankLabel
+G2L["12"] = Instance.new("TextLabel", G2L["2"]);
+G2L["12"]["TextWrapped"] = true;
+G2L["12"]["BorderSizePixel"] = 0;
+G2L["12"]["TextSize"] = 14;
+G2L["12"]["TextScaled"] = true;
+G2L["12"]["BackgroundColor3"] = Color3.fromRGB(126, 126, 126);
+G2L["12"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["12"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["12"]["BackgroundTransparency"] = 0.3;
+G2L["12"]["RichText"] = true;
+G2L["12"]["Size"] = UDim2.new(0, 105, 0, 40);
+G2L["12"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["12"]["Text"] = [[Rank: Base 1]];
+G2L["12"]["Name"] = [[RankLabel]];
+G2L["12"]["Position"] = UDim2.new(0.7, 0, 0.84, 0);
+
+
+-- StarterGui.ScreenGui.ScriptBase.RankLabel.UICorner
+G2L["13"] = Instance.new("UICorner", G2L["12"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.FlingButton
+G2L["14"] = Instance.new("TextButton", G2L["2"]);
+G2L["14"]["TextWrapped"] = true;
+G2L["14"]["BorderSizePixel"] = 0;
+G2L["14"]["TextSize"] = 14;
+G2L["14"]["TextScaled"] = true;
+G2L["14"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["14"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["14"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["14"]["BackgroundTransparency"] = 0.2;
+G2L["14"]["Size"] = UDim2.new(0, 70, 0, 40);
+G2L["14"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["14"]["Text"] = [[Fling]];
+G2L["14"]["Name"] = [[FlingButton]];
+G2L["14"]["Position"] = UDim2.new(0, 0, 0.32, 0);
+
+
+-- StarterGui.ScreenGui.ScriptBase.FlingButton.UICorner
+G2L["15"] = Instance.new("UICorner", G2L["14"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.FlingScro
+G2L["16"] = Instance.new("ScrollingFrame", G2L["2"]);
+G2L["16"]["Active"] = true;
+G2L["16"]["BorderSizePixel"] = 0;
+G2L["16"]["Name"] = [[FlingScro]];
+G2L["16"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["16"]["Size"] = UDim2.new(0, 70, 0, 40);
+G2L["16"]["ScrollBarImageColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["16"]["Position"] = UDim2.new(0.21429, 0, 0.32, 0);
+G2L["16"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["16"]["BackgroundTransparency"] = 0.2;
+
+
+-- StarterGui.ScreenGui.ScriptBase.FlingScro.UIListLayout
+G2L["17"] = Instance.new("UIListLayout", G2L["16"]);
+G2L["17"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.ScreenGui.ScriptBase.FlingScro.UICorner
+G2L["18"] = Instance.new("UICorner", G2L["16"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.FlyText
+G2L["19"] = Instance.new("TextBox", G2L["2"]);
+G2L["19"]["Name"] = [[FlyText]];
+G2L["19"]["BorderSizePixel"] = 0;
+G2L["19"]["TextWrapped"] = true;
+G2L["19"]["TextSize"] = 14;
+G2L["19"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["19"]["TextScaled"] = true;
+G2L["19"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["19"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["19"]["Size"] = UDim2.new(0, 70, 0, 40);
+G2L["19"]["Position"] = UDim2.new(0.21225, 0, -0.00028, 0);
+G2L["19"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["19"]["Text"] = [[set fly speed]];
+
+
+-- StarterGui.ScreenGui.ScriptBase.FlyText.UICorner
+G2L["1a"] = Instance.new("UICorner", G2L["19"]);
+
+
+
+-- StarterGui.ScreenGui.ScriptBase.UICorner
+G2L["1b"] = Instance.new("UICorner", G2L["2"]);
+
+
+
+-- StarterGui.ScreenGui.CloseFrame
+G2L["1c"] = Instance.new("Frame", G2L["1"]);
+G2L["1c"]["Visible"] = false;
+G2L["1c"]["BorderSizePixel"] = 0;
+G2L["1c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1c"]["Size"] = UDim2.new(0, 80, 0, 40);
+G2L["1c"]["Position"] = UDim2.new(0.46875, 0, 0.40307, 0);
+G2L["1c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1c"]["Name"] = [[CloseFrame]];
+G2L["1c"]["BackgroundTransparency"] = 0.5;
+
+
+-- StarterGui.ScreenGui.CloseFrame.UIDragDetector
+G2L["1d"] = Instance.new("UIDragDetector", G2L["1c"]);
+
+
+
+-- StarterGui.ScreenGui.CloseFrame.UICorner
+G2L["1e"] = Instance.new("UICorner", G2L["1c"]);
+
+
+
+-- StarterGui.ScreenGui.CloseFrame.OpenButton
+G2L["1f"] = Instance.new("TextButton", G2L["1c"]);
+G2L["1f"]["TextWrapped"] = true;
+G2L["1f"]["BorderSizePixel"] = 0;
+G2L["1f"]["TextSize"] = 14;
+G2L["1f"]["TextScaled"] = true;
+G2L["1f"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1f"]["BackgroundColor3"] = Color3.fromRGB(0, 255, 0);
+G2L["1f"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1f"]["BackgroundTransparency"] = 0.8;
+G2L["1f"]["Size"] = UDim2.new(0, 40, 0, 40);
+G2L["1f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1f"]["Text"] = [[O]];
+G2L["1f"]["Name"] = [[OpenButton]];
+G2L["1f"]["Position"] = UDim2.new(0.49248, 0, -0.003, 0);
+
+
+-- StarterGui.ScreenGui.CloseFrame.OpenButton.UICorner
+G2L["20"] = Instance.new("UICorner", G2L["1f"]);
+
+
+
+-- StarterGui.ScreenGui.OpenClose
+G2L["21"] = Instance.new("LocalScript", G2L["1"]);
+G2L["21"]["Name"] = [[OpenClose]];
+
+
+-- StarterGui.ScreenGui.Speed
+G2L["22"] = Instance.new("LocalScript", G2L["1"]);
+G2L["22"]["Name"] = [[Speed]];
+
+
+-- StarterGui.ScreenGui.Noclip
+G2L["23"] = Instance.new("LocalScript", G2L["1"]);
+G2L["23"]["Name"] = [[Noclip]];
+
+
+-- StarterGui.ScreenGui.Fling
+G2L["24"] = Instance.new("LocalScript", G2L["1"]);
+G2L["24"]["Name"] = [[Fling]];
+
+
+-- StarterGui.ScreenGui.Fly
+G2L["25"] = Instance.new("LocalScript", G2L["1"]);
+G2L["25"]["Name"] = [[Fly]];
+
+
+-- StarterGui.ScreenGui.OpenClose
+local function C_21()
+local script = G2L["21"];
+	local gui = script.Parent
+	
+	local scriptBase = gui:WaitForChild("ScriptBase")
+	local closeFrame = gui:WaitForChild("CloseFrame")
+	
+	local closeButton = scriptBase:WaitForChild("CloseButton")
+	local openButton = closeFrame:WaitForChild("OpenButton")
+	
+	closeFrame.Visible = false
+	scriptBase.Visible = true
+	
+	closeButton.MouseButton1Click:Connect(function()
+		scriptBase.Visible = false
+		closeFrame.Visible = true
+	end)
+	
+	openButton.MouseButton1Click:Connect(function()
+		closeFrame.Visible = false
+		scriptBase.Visible = true
+	end)
+end;
+task.spawn(C_21);
+-- StarterGui.ScreenGui.Speed
+local function C_22()
+local script = G2L["22"];
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	local gui = script.Parent --.ScreenGui
+	local scriptBase = gui:WaitForChild("ScriptBase")
+	
+	local speedButton = scriptBase:WaitForChild("SpeedButton") -- TextButton
+	local setSpeedBox = scriptBase:WaitForChild("SetSpeed")     -- TextBox
+	
+	-- Стандартная нормальная скорость
+	local NORMAL_SPEED = 16
+	local ZERO_SPEED = 0.5 -- почти стоит, но не совсем 0, чтобы не ломать анимацию
+	
+	speedButton.MouseButton1Click:Connect(function()
+		-- Ждём персонажа
+		local character = player.Character or player.CharacterAdded:Wait()
+		local humanoid = character:WaitForChild("Humanoid")
+	
+		local value = tonumber(setSpeedBox.Text) or 0
+	
+		if value == 0 then
+			-- почти стоит
+			humanoid.WalkSpeed = ZERO_SPEED
+			print("WalkSpeed = почти стоит (0.5)")
+		elseif value == 16 then
+			-- обычная скорость
+			humanoid.WalkSpeed = NORMAL_SPEED
+			print("WalkSpeed = 16 (обычная)")
+		else
+			-- если введено другое число, просто ставим его как скорость
+			humanoid.WalkSpeed = value
+			print("WalkSpeed = "..value)
+		end
+	end)
+end;
+task.spawn(C_22);
+-- StarterGui.ScreenGui.Noclip
+local function C_23()
+local script = G2L["23"];
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	local gui = script.Parent
+	local scriptBase = gui:WaitForChild("ScriptBase")
+	
+	local noclipButton = scriptBase:WaitForChild("NoclipButton")   -- кнопка
+	local label = scriptBase:WaitForChild("ONOFFNoclip")          -- TextLabel
+	
+	local noclipEnabled = false -- изначально выключен
+	
+	-- Фон зелёный (ноклип включён), фон красный (выключен)
+	local COLOR_ON  = Color3.fromRGB(0, 255, 0)   -- фон зелёный
+	local COLOR_OFF = Color3.fromRGB(255, 0, 0)   -- фон красный
+	
+	-- Обновляем текст и фон лейбла
+	local function updateLabel()
+		if noclipEnabled then
+			label.Text = "ON"
+			label.BackgroundColor3 = COLOR_ON
+		else
+			label.Text = "OFF"
+			label.BackgroundColor3 = COLOR_OFF
+		end
+	end
+	
+	-- Включаем ноклип (сквозь стены)
+	local function enableNoclip()
+		local character = player.Character or player.CharacterAdded:Wait()
+		local rootPart = character:WaitForChild("HumanoidRootPart")
+	
+		rootPart.CanCollide = false
+		for _, part in ipairs(character:GetChildren()) do
+			if part:IsA("BasePart") then
+				part.CanCollide = false
+			end
+		end
+		noclipEnabled = true
+		updateLabel()
+	end
+	
+	-- Выключаем ноклип (обычное столкновение)
+	local function disableNoclip()
+		local character = player.Character or player.CharacterAdded:Wait()
+	
+		local rootPart = character:FindFirstChild("HumanoidRootPart")
+		if rootPart then
+			rootPart.CanCollide = true
+		end
+	
+		for _, part in ipairs(character:GetChildren()) do
+			if part:IsA("BasePart") then
+				part.CanCollide = true
+			end
+		end
+		noclipEnabled = false
+		updateLabel()
+	end
+	
+	-- Переключение по кнопке
+	noclipButton.MouseButton1Click:Connect(function()
+		if noclipEnabled then
+			disableNoclip()
+		else
+			enableNoclip()
+		end
+	end)
+	
+	-- Изначально выключен
+	disableNoclip()
+end;
+task.spawn(C_23);
+-- StarterGui.ScreenGui.Fling
+local function C_24()
+local script = G2L["24"];
+	local Players      = game:GetService("Players")
+	local player       = Players.LocalPlayer
+	local RunService   = game:GetService("RunService")
+	
+	local gui          = script.Parent
+	local scriptBase   = gui:WaitForChild("ScriptBase")
+	
+	local flingButton  = scriptBase:WaitForChild("FlingButton")   -- кнопка флинга
+	local flingScro    = scriptBase:WaitForChild("FlingScro")     -- ScrollingFrame
+	
+	local targetPlayer = nil -- текущий выбранный игрок
+	
+	-- Очистка старых элементов перед добавлением
+	local function clearList()
+		for _, child in ipairs(flingScro:GetChildren()) do
+			if child:IsA("TextButton") or child:IsA("TextLabel") then
+				child:Destroy()
+			end
+		end
+	end
+	
+	-- Добавляем ник игрока в ScrollingFrame
+	local function addPlayerToGui(plr)
+		local button = Instance.new("TextButton")
+		button.Name = "PlayerButton_"..plr.Name
+		button.Size = UDim2.new(1, 0, 0, 30)
+		button.Text = plr.Name
+		button.BackgroundColor3 = Color3.new(0.2, 0.2, 0.2)
+		button.TextColor3 = Color3.new(1, 1, 1)
+		button.Font = Enum.Font.Gotham
+		button.BorderSizePixel = 0
+	
+		button.MouseButton1Click:Connect(function()
+			targetPlayer = plr
+			clearList()
+			for _, p in ipairs(Players:GetPlayers()) do
+				local color = (p == targetPlayer) and Color3.new(0, 1, 0) or Color3.new(0.2, 0.2, 0.2)
+				local btn = Instance.new("TextButton")
+				btn.Size = UDim2.new(1, 0, 0, 30)
+				btn.Text = p.Name
+				btn.BackgroundColor3 = color
+				btn.TextColor3 = Color3.new(1, 1, 1)
+				btn.BorderSizePixel = 0
+				btn.ZIndex = 2
+				btn.Parent = flingScro
+			end
+		end)
+	
+		button.Parent = flingScro
+	end
+	
+	-- Обновляем список игроков (все ники в ScrollingFrame)
+	local function updatePlayerList()
+		clearList()
+		for _, plr in ipairs(Players:GetPlayers()) do
+			addPlayerToGui(plr)
+		end
+	end
+	
+	-- Начало флинга выбранного игрока
+	local function startFling(plr)
+		if not plr or not plr.Character then
+			targetPlayer = nil
+			return
+		end
+	
+		local character = plr.Character
+		local rootPart = character:FindFirstChild("HumanoidRootPart")
+		if not rootPart then
+			return
+		end
+	
+		local flingVec = Vector3.new()
+	
+		-- Удаляем старый флинг
+		if rootPart:FindFirstChild("PlayerFlingVelocity") then
+			rootPart.PlayerFlingVelocity:Destroy()
+		end
+	
+		local bv = Instance.new("BodyVelocity")
+		bv.MaxForce = Vector3.new(5e6, 5e6, 5e6)
+		bv.Velocity = Vector3.new(0, 0, 0)
+		bv.Name = "PlayerFlingVelocity"
+		bv.Parent = rootPart
+	
+		local connection
+		connection = RunService.Heartbeat:Connect(function()
+			if not plr or not plr.Character or not plr.Character:FindFirstChild("HumanoidRootPart") then
+				if bv.Parent then
+					bv:Destroy()
+				end
+				if connection then
+					connection:Disconnect()
+					connection = nil
+				end
+				return
+			end
+	
+			-- Направление к тебе (в радиусе примерно 3 юнита)
+			local myRoot = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+			if myRoot then
+				local direction = (myRoot.Position - rootPart.Position).Unit
+				flingVec = direction * 300 -- можно менять силу
+			else
+				flingVec = Vector3.new(0, 0, 0)
+			end
+	
+			bv.Velocity = flingVec
+		end)
+	end
+	
+	flingButton.MouseButton1Click:Connect(function()
+		if targetPlayer then
+			startFling(targetPlayer)
+		end
+	end)
+	
+	-- Обновление списка при присоединении/выходе игрока
+	Players.PlayerAdded:Connect(updatePlayerList)
+	Players.PlayerRemoving:Connect(updatePlayerList)
+	
+	-- Инициализация списка
+	updatePlayerList()
+end;
+task.spawn(C_24);
+-- StarterGui.ScreenGui.Fly
+local function C_25()
+local script = G2L["25"];
+	local Players = game:GetService("Players")
+	local UserInputService = game:GetService("UserInputService")
+	local RunService = game:GetService("RunService")
+	
+	local player = Players.LocalPlayer
+	local flying = false
+	
+	local bodyGyro
+	local bodyVelocity
+	local flyConnection
+	
+	local function getCharacter()
+		local character = player.Character or player.CharacterAdded:Wait()
+		local humanoid = character:WaitForChild("Humanoid")
+		local rootPart = character:WaitForChild("HumanoidRootPart")
+		return character, humanoid, rootPart
+	end
+	
+	local function startFly(speed)
+		if speed <= 0 or flying then
+			return
+		end
+	
+		local character, humanoid, rootPart = getCharacter()
+	
+		bodyGyro = Instance.new("BodyGyro")
+		bodyGyro.P = 9e4
+		bodyGyro.MaxTorque = Vector3.new(math.huge, math.huge, math.huge)
+		bodyGyro.CFrame = rootPart.CFrame
+		bodyGyro.Parent = rootPart
+	
+		bodyVelocity = Instance.new("BodyVelocity")
+		bodyVelocity.MaxForce = Vector3.new(math.huge, math.huge, math.huge)
+		bodyVelocity.Velocity = Vector3.new(0, 0, 0)
+		bodyVelocity.Parent = rootPart
+	
+		humanoid.PlatformStand = true
+		flying = true
+	
+		flyConnection = RunService.Heartbeat:Connect(function()
+			if not flying then return end
+			local camera = workspace.CurrentCamera
+			local moveDir = Vector3.new()
+	
+			if UserInputService:IsKeyDown(Enum.KeyCode.W) then
+				moveDir += camera.CFrame.LookVector
+			end
+			if UserInputService:IsKeyDown(Enum.KeyCode.S) then
+				moveDir -= camera.CFrame.LookVector
+			end
+			if UserInputService:IsKeyDown(Enum.KeyCode.A) then
+				moveDir -= camera.CFrame.RightVector
+			end
+			if UserInputService:IsKeyDown(Enum.KeyCode.D) then
+				moveDir += camera.CFrame.RightVector
+			end
+			if UserInputService:IsKeyDown(Enum.KeyCode.Space) then
+				moveDir += Vector3.new(0, 1, 0)
+			end
+			if UserInputService:IsKeyDown(Enum.KeyCode.LeftControl) then
+				moveDir -= Vector3.new(0, 1, 0)
+			end
+	
+			bodyVelocity.Velocity = moveDir * speed
+			bodyGyro.CFrame = camera.CFrame
+		end)
+	end
+	
+	local function stopFly()
+		local success, err = pcall(function()
+			local character, humanoid = getCharacter()
+	
+			flying = false
+	
+			if flyConnection then
+				flyConnection:Disconnect()
+				flyConnection = nil
+			end
+	
+			if bodyGyro then
+				bodyGyro:Destroy()
+				bodyGyro = nil
+			end
+	
+			if bodyVelocity then
+				bodyVelocity:Destroy()
+				bodyVelocity = nil
+			end
+	
+			humanoid.PlatformStand = false
+		end)
+		if not success then
+			warn("Ошибка в stopFly:", err)
+		end
+	end
+	
+	-- === GUI part (FlyButton + FlyText) ===
+	local gui = player:WaitForChild("PlayerGui"):WaitForChild("ScreenGui") -- или StarterGui.ScreenGui, в зависимости от твоей структуры
+	local scriptBase = gui:WaitForChild("ScriptBase") -- основной фрейм
+	local flyButton = scriptBase:WaitForChild("FlyButton") -- кнопка
+	local flyText = scriptBase:WaitForChild("FlyText")     -- текстбокс
+	
+	-- Основной логикой кнопки FlyButton
+	flyButton.MouseButton1Click:Connect(function()
+		local speed = tonumber(flyText.Text) or 0
+	
+		-- Если уже летит, сначала выключим
+		if flying then
+			stopFly()
+		end
+	
+		-- Если скорость больше 0 → включим полёт
+		if speed > 0 then
+			startFly(speed)
+		end
+	end)
+end;
+task.spawn(C_25);
+
+return G2L["1"], require;
